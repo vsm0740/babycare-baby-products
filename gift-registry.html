@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyCare - Gift Registry</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .feature-page {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .feature-banner {
+            background: #F8E3E7;
+            padding: 40px 25px;
+            text-align: center;
+            border-radius: 18px;
+        }
+
+        .feature-banner h1 {
+            color: #493941;
+        }
+
+        .feature-banner p {
+            color: #66545D;
+            line-height: 1.7;
+        }
+
+        .registry-form {
+            max-width: 650px;
+            margin: 35px auto;
+            padding: 30px;
+            background: white;
+            border: 1px solid #F0DCE1;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .registry-form h2 {
+            color: #493941;
+            margin-bottom: 20px;
+        }
+
+        .registry-form label {
+            display: block;
+            margin: 15px 0 7px;
+            color: #493941;
+            font-weight: 600;
+        }
+
+        .registry-form input,
+        .registry-form select,
+        .registry-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #DEC9CF;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font: inherit;
+        }
+
+        .registry-form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .registry-form button {
+            margin-top: 20px;
+            padding: 13px 25px;
+            background: #B96D81;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .registry-form button:hover {
+            background: #98566A;
+        }
+
+        #registryMessage {
+            color: #38734A;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="image/logo.png" alt="Mother holding baby">
+            <span>BabyCare</span>
+        </a>
+
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="account.html">Account</a>
+                <a href="cart.html">🛒 Cart</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="feature-page">
+
+    <section class="feature-banner">
+        <h1>BabyCare Gift Registry</h1>
+        <p>
+            Celebrate special moments with thoughtful gifts
+            for your little one.
+        </p>
+    </section>
+
+    <form class="registry-form" id="giftRegistryForm">
+
+        <h2>Create Your Gift Registry</h2>
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required
+               placeholder="Enter your name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required
+               placeholder="Enter your email">
+
+        <label for="occasion">Occasion</label>
+        <select id="occasion" required>
+            <option value="">Select an occasion</option>
+            <option>Baby Shower</option>
+            <option>Welcome Baby</option>
+            <option>First Birthday</option>
+            <option>Other Celebration</option>
+        </select>
+
+        <label for="eventDate">Event Date</label>
+        <input type="date" id="eventDate">
+
+        <label for="preferences">Gift Preferences</label>
+        <textarea id="preferences"
+                  placeholder="Example: Diapers, toys, baby clothes..."></textarea>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes"
+                  placeholder="Any additional information"></textarea>
+
+        <button type="submit">Create Registry</button>
+
+        <p id="registryMessage"></p>
+
+    </form>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div>
+            <h2>BabyCare</h2>
+            <p>Your trusted source for baby products.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>&copy; 2026 BabyCare. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("giftRegistryForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const registry = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        occasion: document.getElementById("occasion").value,
+        date: document.getElementById("eventDate").value,
+        preferences: document.getElementById("preferences").value,
+        notes: document.getElementById("notes").value
+    };
+
+    let registries = JSON.parse(
+        localStorage.getItem("babycareGiftRegistries") || "[]"
+    );
+
+    registries.push(registry);
+
+    localStorage.setItem(
+        "babycareGiftRegistries",
+        JSON.stringify(registries)
+    );
+
+    document.getElementById("registryMessage").textContent =
+        "Your gift registry has been saved successfully!";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

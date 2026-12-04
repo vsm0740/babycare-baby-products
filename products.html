@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyCare - Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+    <img src="image/logo.png" alt="Mother holding baby">
+    <span>BabyCare</span>
+</a>
+
+        <div class="nav-icons">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="account.html">👤 Account</a>
+            <a href="cart.html">🛒 Cart</a>
+        </div>
+    </nav>
+</header>
+
+<main class="products-page">
+
+    <!-- PAGE HEADING -->
+    <section class="products-heading">
+        <h1>Our Baby Products</h1>
+        <p>Everything your little one needs, all in one place.</p>
+    </section>
+
+    <!-- PRODUCT SEARCH -->
+    <section class="product-search">
+        <input type="text" id="productSearch"
+        placeholder="Search for baby products...">
+        <button type="button" id="searchButton">Search</button>
+    </section>
+    
+
+<!-- PRODUCT FILTERS -->
+<section class="product-filters">
+
+    <h2>Filter Products</h2>
+
+    <div class="filter-controls">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Diapers & Wipes">Diapers & Wipes</option>
+            <option value="Feeding & Nursing">Feeding & Nursing</option>
+            <option value="Baby Clothing">Baby Clothing</option>
+            <option value="Nursery & Maternity">Nursery & Maternity</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="0-300">Below ₹300</option>
+            <option value="300-500">₹300 - ₹500</option>
+            <option value="500+">Above ₹500</option>
+        </select>
+
+        <button type="button" id="resetFilters">
+            Reset Filters
+        </button>
+
+    </div>
+
+    <p id="filterMessage"></p>
+
+</section>
+
+    <!-- PRODUCT CATEGORIES -->
+    <section class="product-categories">
+        <h2>Product Categories</h2>
+
+        <div class="category-list">
+
+            <a href="#diapers">🧷 Diapers & Wipes</a>
+
+            <a href="#feeding">🍼 Feeding & Nursing</a>
+
+            <a href="#clothing">👕 Baby Clothing</a>
+
+            <a href="#nursery">🛏️ Nursery & Maternity</a>
+
+        </div>
+    </section>
+
+
+<!-- DIAPERS & WIPES -->
+<section class="product-section" id="diapers">
+    <h2>Diapers & Wipes</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <a href="product-details.html?id=diapers">
+                <img src="image/diaper.jpg" alt="Baby Diapers">
+                <h3>Disposable Diapers</h3>
+            </a>
+            <p>₹499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="product-details.html?id=wipes">
+                <img src="image/wipes.jpg" alt="Baby Wipes">
+                <h3>Baby Wipes</h3>
+            </a>
+            <p>₹199</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FEEDING & NURSING -->
+<section class="product-section" id="feeding">
+    <h2>Feeding & Nursing</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <a href="product-details.html?id=bottle">
+                <img src="image/bottle.jpg" alt="Baby Bottle">
+                <h3>Baby Feeding Bottle</h3>
+            </a>
+            <p>₹299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="product-details.html?id=bibs">
+                <img src="image/bib.jpg" alt="Baby Bibs">
+                <h3>Baby Bibs</h3>
+            </a>
+            <p>₹149</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BABY CLOTHING -->
+<section class="product-section" id="clothing">
+    <h2>Baby Clothing</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <a href="product-details.html?id=onesie">
+                <img src="image/onesie.jpg" alt="Baby Onesie">
+                <h3>Baby Onesie</h3>
+            </a>
+            <p>₹399</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="product-details.html?id=sleepwear">
+                <img src="image/sleepwear.jpg" alt="Baby Sleepwear">
+                <h3>Baby Sleepwear</h3>
+            </a>
+            <p>₹449</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- NURSERY & MATERNITY -->
+<section class="product-section" id="nursery">
+    <h2>Nursery & Maternity</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <a href="product-details.html?id=crib">
+                <img src="image/crib.jpg" alt="Baby Crib">
+                <h3>Baby Crib</h3>
+            </a>
+            <p>₹2499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="product-details.html?id=toy">
+                <img src="image/toys.jpg" alt="Baby Toys">
+                <h3>Baby Toys</h3>
+            </a>
+            <p>₹299</p>
+            <button>Add to Cart</button>
+        </div>
+    
+
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+</main>
+<!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 BabyCare. All rights reserved.</p>
+    </footer>
+</body>
+</html>

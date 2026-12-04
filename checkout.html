@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | BabyCare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+    <img src="image/logo.png" alt="Mother holding baby">
+    <span>BabyCare</span>
+</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- CHECKOUT PAGE -->
+<main class="checkout-page">
+
+    <h1>Checkout</h1>
+    <p class="checkout-subtitle">
+        Complete your details to place your order.
+    </p>
+
+    <div class="checkout-container">
+
+        <!-- DELIVERY INFORMATION -->
+        <section class="checkout-form">
+
+            <h2>Delivery Information</h2>
+
+            <form id="checkoutForm">
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName"
+                    placeholder="Enter your full name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label for="address">House / Street Address</label>
+                <textarea id="address"
+                    placeholder="Enter your delivery address"
+                    rows="3" required></textarea>
+
+                <div class="checkout-row">
+
+                    <div>
+                        <label for="city">City</label>
+                        <input type="text" id="city"
+                            placeholder="City" required>
+                    </div>
+
+                    <div>
+                        <label for="pincode">PIN Code</label>
+                        <input type="text" id="pincode"
+                            placeholder="PIN Code"
+                            pattern="[0-9]{6}" maxlength="6" required>
+                    </div>
+
+                </div>
+
+                <!-- PAYMENT -->
+                <h2 class="payment-heading">Payment Method</h2>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment"
+                        value="Cash on Delivery" checked>
+                    Cash on Delivery
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment"
+                        value="Demo UPI Payment">
+                    UPI Payment (Demo)
+                </label>
+
+                <p class="payment-note">
+                    This is a demonstration checkout.
+                    No actual payment will be processed.
+                </p>
+
+                <button type="submit" class="place-order-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ORDER SUMMARY -->
+        <aside class="checkout-summary">
+
+            <h2>Order Summary</h2>
+
+            <div id="checkoutItems">
+                <!-- Products will appear here -->
+            </div>
+
+            <div class="checkout-summary-row">
+                <span>Subtotal</span>
+                <strong id="checkoutSubtotal">₹0</strong>
+            </div>
+
+            <div class="checkout-summary-row">
+                <span>Delivery</span>
+                <strong id="checkoutDelivery">Free</strong>
+            </div>
+
+            <div class="checkout-summary-row checkout-total">
+                <span>Total</span>
+                <strong id="checkoutTotal">₹0</strong>
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 BabyCare. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

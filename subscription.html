@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyCare - Subscriptions</title>
+    <link rel="stylesheet" href="css/style.css">
+
+
+<style>
+    .feature-page {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    /* TOP BANNER */
+    .feature-banner {
+        background: linear-gradient(135deg, #F8E3E7, #FCEEF0);
+        padding: 45px 25px;
+        text-align: center;
+        border-radius: 20px;
+        border: 1px solid #F0D5DC;
+    }
+
+    .feature-banner h1 {
+        color: #493941;
+        font-size: 32px;
+        margin-bottom: 12px;
+    }
+
+    .feature-banner p {
+        color: #75636A;
+        line-height: 1.7;
+    }
+
+    /* SUBSCRIPTION CARDS */
+    .plan-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin: 35px 0;
+    }
+
+    .plan-card {
+        background: #FBE9ED;
+        padding: 30px 20px;
+        border-radius: 18px;
+        text-align: center;
+        border: 1px solid #F0D5DC;
+        transition: 0.3s;
+    }
+
+    .plan-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(185, 109, 129, 0.15);
+    }
+
+    .plan-card h3 {
+        color: #B96D81;
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .plan-card p {
+        color: #66545D;
+        line-height: 1.7;
+    }
+
+    /* SUBSCRIPTION FORM */
+    .subscription-form {
+        max-width: 650px;
+        margin: 40px auto;
+        padding: 35px;
+        background: #FFFFFF;
+        border: 1px solid #F0DCE1;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(73, 57, 65, 0.08);
+    }
+
+    .subscription-form h2 {
+        text-align: center;
+        color: #493941;
+        margin-bottom: 28px;
+        font-size: 25px;
+    }
+
+    .subscription-form label {
+        display: block;
+        margin: 17px 0 8px;
+        color: #493941;
+        font-weight: 600;
+    }
+
+    .subscription-form input,
+    .subscription-form select {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #E5CBD2;
+        border-radius: 9px;
+        box-sizing: border-box;
+        font: inherit;
+        background: #FFFAFB;
+        outline: none;
+    }
+
+    .subscription-form input:focus,
+    .subscription-form select:focus {
+        border-color: #B96D81;
+        box-shadow: 0 0 0 3px rgba(185, 109, 129, 0.12);
+    }
+
+    /* SAVE BUTTON */
+    .subscription-form button {
+        display: block;
+        margin: 25px auto 15px;
+        padding: 14px 35px;
+        background: #B96D81;
+        color: white;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .subscription-form button:hover {
+        background: #98566A;
+        transform: translateY(-2px);
+    }
+
+    #subscriptionMessage {
+        text-align: center;
+        color: #38734A;
+        font-weight: bold;
+    }
+
+    .note {
+        color: #75636A;
+        font-size: 13px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    /* MOBILE VIEW */
+    @media (max-width: 700px) {
+        .plan-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .subscription-form {
+            padding: 25px 18px;
+        }
+
+        .feature-banner h1 {
+            font-size: 25px;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="image/logo.png" alt="Mother holding baby">
+            <span>BabyCare</span>
+        </a>
+
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="account.html">Account</a>
+                <a href="cart.html">🛒 Cart</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="feature-page">
+
+    <section class="feature-banner">
+        <h1>BabyCare Subscriptions</h1>
+        <p>
+            Never run out of your baby's everyday essentials.
+            Choose a convenient restocking plan.
+        </p>
+    </section>
+
+    <section class="plan-grid">
+
+        <div class="plan-card">
+            <h3>Diaper Care</h3>
+            <p>Regular diaper and changing essentials.</p>
+        </div>
+
+        <div class="plan-card">
+            <h3>Feeding Care</h3>
+            <p>Bottles, bibs and feeding essentials.</p>
+        </div>
+
+        <div class="plan-card">
+            <h3>Baby Care</h3>
+            <p>Wipes and everyday baby-care products.</p>
+        </div>
+
+    </section>
+
+    <form class="subscription-form" id="subscriptionForm">
+
+        <h2>Choose Your Subscription</h2>
+
+        <label for="customerName">Your Name</label>
+        <input type="text" id="customerName" required
+               placeholder="Enter your name">
+
+        <label for="customerEmail">Email Address</label>
+        <input type="email" id="customerEmail" required
+               placeholder="Enter your email">
+
+        <label for="essentials">Choose Essentials</label>
+        <select id="essentials" required>
+            <option value="">Select a category</option>
+            <option>Diaper Care</option>
+            <option>Feeding Care</option>
+            <option>Baby Care</option>
+        </select>
+
+        <label for="frequency">Delivery Frequency</label>
+        <select id="frequency" required>
+            <option value="">Select frequency</option>
+            <option>Every 2 Weeks</option>
+            <option>Every Month</option>
+            <option>Every 2 Months</option>
+        </select>
+
+        <button type="submit">Save Subscription</button>
+
+        <p id="subscriptionMessage"></p>
+
+        <p class="note">
+            Demo feature only. No actual payment or delivery is processed.
+        </p>
+
+    </form>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div>
+            <h2>BabyCare</h2>
+            <p>Your trusted source for baby products.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>&copy; 2026 BabyCare. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("subscriptionForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const subscription = {
+        name: document.getElementById("customerName").value,
+        email: document.getElementById("customerEmail").value,
+        essentials: document.getElementById("essentials").value,
+        frequency: document.getElementById("frequency").value
+    };
+
+    let subscriptions = JSON.parse(
+        localStorage.getItem("babycareSubscriptions") || "[]"
+    );
+
+    subscriptions.push(subscription);
+
+    localStorage.setItem(
+        "babycareSubscriptions",
+        JSON.stringify(subscriptions)
+    );
+
+    document.getElementById("subscriptionMessage").textContent =
+        "Your subscription preference has been saved successfully!";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

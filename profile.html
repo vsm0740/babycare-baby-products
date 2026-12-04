@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyCare - My Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="image/logo.png" alt="Mother holding baby">
+            <span>BabyCare</span>
+        </a>
+
+        <div class="nav-icons">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="account.html">Account</a>
+            <a href="cart.html">🛒 Cart</a>
+        </div>
+    </nav>
+</header>
+
+<main class="profile-page">
+
+    <section class="profile-heading">
+        <h1>My Profile</h1>
+        <p>Manage your BabyCare account and preferences.</p>
+    </section>
+
+    <section class="profile-container">
+
+        <div class="profile-sidebar">
+            <h2>My Account</h2>
+            <a href="#personal-info">Personal Information</a>
+            <a href="#my-orders">My Orders</a>
+            <a href="#saved-addresses">Saved Addresses</a>
+            <a href="#wishlist">My Wishlist</a>
+            <a href="#baby-registry">Baby Registry</a>
+        </div>
+
+        <div class="profile-content">
+
+            <!-- PERSONAL INFORMATION -->
+            <section class="profile-card" id="personal-info">
+                <h2>Personal Information</h2>
+
+                <p><strong>Name:</strong> <span id="profileName">Guest</span></p>
+                <p><strong>Email:</strong> <span id="profileEmail">Not available</span></p>
+                <p><strong>Phone:</strong> <span id="profilePhone">Not available</span></p>
+
+                <button type="button" id="editProfileBtn">Edit Profile</button>
+
+                <form id="editProfileForm" hidden>
+                    <input type="text" id="editName"
+                           placeholder="Enter your name" required>
+
+                    <input type="email" id="editEmail"
+                           placeholder="Enter your email" required>
+
+                    <input type="tel" id="editPhone"
+                           placeholder="Enter your phone number" required>
+
+                    <button type="submit">Save Changes</button>
+                    <button type="button" id="cancelProfileBtn">Cancel</button>
+                </form>
+            </section>
+
+            <!-- ORDERS -->
+            <section class="profile-card" id="my-orders">
+                <h2>My Orders</h2>
+                <p>You have no recent orders.</p>
+                <a href="products.html">Explore Products</a>
+            </section>
+
+            <!-- ADDRESSES -->
+            <section class="profile-card" id="saved-addresses">
+                <h2>Saved Addresses</h2>
+
+                <div id="addressList">
+                    <p>No address added yet.</p>
+                </div>
+
+                <button type="button" id="addAddressBtn">Add Address</button>
+
+                <form id="addressForm" hidden>
+                    <input type="text" id="addressName"
+                           placeholder="Full name" required>
+
+                    <input type="tel" id="addressPhone"
+                           placeholder="Phone number" required>
+
+                    <textarea id="addressDetails"
+                              placeholder="House number, street, area"
+                              required></textarea>
+
+                    <input type="text" id="addressCity"
+                           placeholder="City" required>
+
+                    <input type="text" id="addressPincode"
+                           placeholder="PIN code" required>
+
+                    <button type="submit">Save Address</button>
+                    <button type="button" id="cancelAddressBtn">Cancel</button>
+                </form>
+            </section>
+
+            <!-- WISHLIST -->
+            <section class="profile-card" id="wishlist">
+                <h2>My Wishlist</h2>
+                <p>Your favourite products will appear here.</p>
+                <a href="products.html">Browse Products</a>
+            </section>
+
+            <!-- BABY REGISTRY -->
+            <section class="profile-card" id="baby-registry">
+                <h2>Baby Registry</h2>
+
+                <div id="registryDisplay">
+                    <p>Create a list of essential items for your little one.</p>
+                </div>
+
+                <button type="button" id="createRegistryBtn">
+                    Create Registry
+                </button>
+
+                <form id="registryForm" hidden>
+                    <input type="text" id="registryName"
+                           placeholder="Enter registry name" required>
+
+                    <input type="date" id="registryDate" required>
+
+                    <button type="submit">Save Registry</button>
+                    <button type="button" id="cancelRegistryBtn">Cancel</button>
+                </form>
+            </section>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 BabyCare. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
